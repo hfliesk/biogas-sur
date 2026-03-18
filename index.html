@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIOGAS SUR SpA | Energía Circular en la Araucanía</title>
+    <meta name="description" content="Líderes en biodigestores y biometano en la Región de la Araucanía. Transformamos residuos en energía limpia.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: {
+                            50: '#f2f7f5',
+                            800: '#1b4332',
+                            900: '#081c15',
+                        },
+                        accent: '#2d6a4f',
+                        charcoal: {
+                            800: '#343a40',
+                            900: '#1a1d20',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(8, 28, 21, 0.4), rgba(8, 28, 21, 0.85));
+        }
+        .text-balance { text-wrap: balance; }
+    </style>
+</head>
+<body class="bg-white text-charcoal-900 font-sans antialiased selection:bg-forest-800 selection:text-white">
+
+    <nav class="fixed w-full z-[100] transition-all duration-500 glass-nav border-b border-gray-100" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2 group cursor-pointer">
+                <div class="p-2 bg-forest-800 rounded-lg group-hover:rotate-12 transition-transform">
+                    <i data-lucide="leaf" class="text-white w-5 h-5"></i>
+                </div>
+                <span class="font-bold text-xl tracking-tighter text-forest-900 uppercase">Biogas Sur<span class="text-accent font-light italic ml-1 leading-none">SpA</span></span>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-10">
+                <div class="flex gap-8 text-sm font-semibold text-charcoal-800">
+                    <a href="#about" class="hover:text-forest-800 transition-colors relative after:content-[''] after:absolute after:w-0 after:h-0.5 after:bg-forest-800 after:left-0 after:-bottom-1 hover:after:w-full after:transition-all">Nosotros</a>
+                    <a href="#services" class="hover:text-forest-800 transition-colors">Tecnología</a>
+                    <a href="#projects" class="hover:text-forest-800 transition-colors">Proyectos</a>
+                    <a href="#contact" class="hover:text-forest-800 transition-colors">Contacto</a>
+                </div>
+                
+                <button id="langToggle" class="flex items-center gap-2 px-4 py-2 rounded-full border border-gray-200 text-xs font-bold hover:bg-gray-50 transition-all">
+                    <i data-lucide="languages" class="w-4 h-4 text-forest-800"></i>
+                    <span>ES | EN</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative h-[95vh] flex items-center pt-20 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&q=80" alt="Araucanía" class="w-full h-full object-cover scale-110 motion-safe:animate-[pulse_8s_ease-in-out_infinite]">
+            <div class="absolute inset-0 hero-gradient"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-6 w-full">
+            <div class="max-w-3xl" data-aos="fade-right" data-aos-duration="1000">
+                <div class="inline-flex items-center gap-2 py-2 px-4 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-xs font-bold tracking-widest uppercase mb-8">
+                    <span class="relative flex h-2 w-2">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-accent"></span>
+                    </span>
+                    Región de la Araucanía, Chile
+                </div>
+                <h1 class="text-5xl md:text-8xl font-bold text-white leading-[1.1] mb-8 text-balance">Energía que nace de la tierra.</h1>
+                <p class="text-xl text-gray-200 font-light mb-12 max-w-xl leading-relaxed">Implementamos ingeniería de biodigestión de clase mundial para convertir residuos en biometano de alto valor energético.</p>
+                
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contact" class="bg-forest-800 text-white px-10 py-5 rounded-xl font-bold hover:bg-forest-900 transition-all text-center shadow-lg shadow-forest-900/20">
+                        Hablar con un experto
+                    </a>
+                    <a href="#services" class="bg-white/10 backdrop-blur-sm text-white border border-white/30 px-10 py-5 rounded-xl font-bold hover:bg-white/20 transition-all text-center">
+                        Nuestra Tecnología
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="relative z-20 -mt-16 max-w-6xl mx-auto px-6">
+        <div class="bg-white grid grid-cols-2 md:grid-cols-4 gap-8 p-10 shadow-2xl shadow-forest-900/10 rounded-2xl border border-gray-100">
+            <div class="text-center md:border-r border-gray-100">
+                <div class="text-3xl font-bold text-forest-900 mb-1">+15k</div>
+                <div class="text-[10px] text-gray-400 uppercase font-black tracking-tighter">Ton CO2 Evitadas</div>
+            </div>
+            <div class="text-center md:border-r border-gray-100">
+                <div class="text-3xl font-bold text-forest-900 mb-1">12</div>
+                <div class="text-[10px] text-gray-400 uppercase font-black tracking-tighter">Plantas Operativas</div>
+            </div>
+            <div class="text-center md:border-r border-gray-100">
+                <div class="text-3xl font-bold text-forest-900 mb-1">24/7</div>
+                <div class="text-[10px] text-gray-400 uppercase font-black tracking-tighter">Soporte Técnico</div>
+            </div>
+            <div class="text-center">
+                <div class="text-3xl font-bold text-forest-900 mb-1">100%</div>
+                <div class="text-[10px] text-gray-400 uppercase font-black tracking-tighter">Capital Regional</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-20 items-center">
+            <div data-aos="fade-up">
+                <h2 class="text-accent font-black text-xs uppercase tracking-[0.2em] mb-4">Ingeniería Sustentable</h2>
+                <h3 class="text-4xl md:text-5xl font-bold text-charcoal-900 mb-8 leading-tight">Liderando la autonomía energética del Sur.</h3>
+                <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+                    En <strong>BIOGAS SUR SpA</strong>, no solo construimos infraestructura; diseñamos ecosistemas de valor. Transformamos los desafíos ambientales de la industria agropecuaria en soluciones de energía limpia y fertilizantes orgánicos de alta calidad.
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3 text-charcoal-800 font-medium">
+                        <i data-lucide="check-circle-2" class="text-accent w-5 h-5"></i>
+                        Optimización de procesos biológicos
+                    </li>
+                    <li class="flex items-center gap-3 text-charcoal-800 font-medium">
+                        <i data-lucide="check-circle-2" class="text-accent w-5 h-5"></i>
+                        Cumplimiento estricto de normativa SEC
+                    </li>
+                </ul>
+            </div>
+            <div class="relative" data-aos="zoom-in-left">
+                <div class="absolute -inset-4 bg-forest-50 rounded-2xl -rotate-2"></div>
+                <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&q=80" alt="Tecnología" class="relative rounded-2xl shadow-xl object-cover h-[500px] w-full">
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-charcoal-900 py-12">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="flex justify-center items-center gap-2 text-white mb-6">
+                <i data-lucide="leaf" class="text-accent w-6 h-6"></i>
+                <span class="font-bold text-xl tracking-tighter">BIOGAS SUR SpA</span>
+            </div>
+            <p class="text-gray-500 text-sm">© 2026 Biogas Sur SpA. Temuco, Región de la Araucanía.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Inicializar Iconos
+        lucide.createIcons();
+
+        // Inicializar Animaciones al Scroll
+        AOS.init({
+            once: true,
+            duration: 800,
+            easing: 'ease-out-quad'
+        });
+
+        // Cambio de color Navbar al hacer scroll
+        const navbar = document.getElementById('navbar');
+        window.onscroll = () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('py-3', 'shadow-sm');
+                navbar.classList.remove('py-0');
+            } else {
+                navbar.classList.remove('py-3', 'shadow-sm');
+            }
+        };
+    </script>
+</body>
+</html>
